@@ -4,6 +4,8 @@ Save time. Eliminate repetitive work. Automate AutoCAD.
 
 This repository is dedicated to **AutoCAD automation**, featuring practical techniques that improve productivity and simplify repetitive drafting tasks.
 
+If automation can save even a few minutes on a task you perform every day, it quickly adds up to hours of productivity.
+
 ## What You'll Find
 
 * 🚀 Time-saving AutoCAD tips and tricks
@@ -30,6 +32,3 @@ This repository is designed for:
 * Share practical automation techniques
 * Help engineers and designers save valuable time
 
----
-
-If automation can save even a few minutes on a task you perform every day, it quickly adds up to hours of productivity.
