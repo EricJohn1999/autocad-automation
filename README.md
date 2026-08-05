@@ -34,10 +34,4 @@ Instead of performing repetitive tasks manually, an AutoLISP program can execute
 ## LSP File to download
 1. [Add-Prefix-To-Text)](https://barlancedigital.gumroad.com/l/AutocadLspPrefix?layout=profile) is an AutoLISP command that automatically adds a user-defined prefix to multiple Text, MText, and Multileader objects in AutoCAD. After selecting the desired objects and entering a prefix, the script updates each selected text by placing the prefix at the beginning while preserving the original content. This eliminates the need to manually edit each text object one at a time. [Download here](https://barlancedigital.gumroad.com/l/AutocadLspPrefix?layout=profile)
 
-  **Use Cases**
-  * Adding equipment or drawing prefixes (e.g., EQ-, CB-, TR-).
-  * Updating tag numbers or reference labels in bulk.
-  * Applying project-specific naming conventions.
-  * Standardizing text across drawings before submission
-
 2. [Turn-Layer-Off-at-Once](https://barlancedigital.gumroad.com/l/AutoCADLspTurnOffLayerAtOnce) These commands are written for AutoCAD and help you quickly hide all the layers you're not currently working on. There are three versions, depending on how much control you want. [Download here](https://barlancedigital.gumroad.com/l/AutoCADLspTurnOffLayerAtOnce)
