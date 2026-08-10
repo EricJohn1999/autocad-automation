@@ -47,3 +47,11 @@ Instead of performing repetitive tasks manually, an AutoLISP program can execute
    The command remembers your last settings, automatically adjusts the text size to match the current drawing scale, and enlarges the hexagon for three-digit numbers to keep everything clear and readable.
   
    By eliminating repetitive manual editing, this tool makes numbering faster, more consistent, and far less tedious, allowing you to focus on your design instead of repetitive drafting tasks.
+
+6. [To-Upper-Case](https://barlancedigital.gumroad.com/l/AutoCADLspToupper?layout=profile) AutoLISP quickly converts selected TEXT and MTEXT objects to uppercase, saving you from manually editing each text item one by one. With a simple selection, all lowercase letters are instantly transformed into capital letters—making drawings cleaner, more consistent, and much faster to update.
+
+7. [Add-Suffix-To-Text](https://barlancedigital.gumroad.com/l/AutoCadLispAddSuffixToText?layout=profile) AutoLISP makes adding a suffix to multiple TEXT, MTEXT, and MULTILEADER objects fast and effortless. Simply select the objects, enter the suffix, and the function automatically appends it to each one—eliminating repetitive manual editing and saving valuable time. It turns a tedious task into a quick, satisfying one-step automation.
+
+8. [Auto-Increment-Number-Inside-Circle](https://barlancedigital.gumroad.com/l/AutoCadLispAutoNumberInsideCircle?layout=profile) AutoLISP makes numbering repetitive AutoCAD tasks faster, smoother, and less frustrating. It automatically places sequential numbers inside circles at locations you click, with customizable starting numbers and increments. The circle size adjusts based on the number of digits, while the text size follows the drawing scale—so you can quickly create clean, consistent numbered markers without manually typing.
+
+
